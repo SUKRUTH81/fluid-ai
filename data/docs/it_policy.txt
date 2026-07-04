@@ -1,0 +1,20 @@
+IT Support Policy
+
+VPN Access: Employees must use the company VPN when connecting to internal systems from
+outside the office network. VPN credentials are issued by the IT team within 1 business day
+of a request being submitted.
+
+Password Policy: Passwords must be at least 12 characters, rotated every 90 days, and cannot
+reuse the last 5 passwords. Multi-factor authentication is mandatory for all corporate accounts.
+
+Hardware Requests: New laptop requests take 3-5 business days to fulfill. Loaner equipment is
+available same-day for urgent cases through the front desk.
+
+Ticket Priority Levels:
+- P1 (Critical): System outage affecting multiple users. Response time: 30 minutes.
+- P2 (High): Single user blocked from working. Response time: 4 hours.
+- P3 (Medium): Non-blocking issue. Response time: 1 business day.
+- P4 (Low): Cosmetic or minor request. Response time: 3 business days.
+
+Software Installation: Employees can self-install software from the approved catalog in the
+Company App Store. Anything outside the catalog requires manager approval submitted via ticket.

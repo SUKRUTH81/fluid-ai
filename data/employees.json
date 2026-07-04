@@ -1,0 +1,7 @@
+[
+  {"id": "E1001", "name": "Priya Sharma", "department": "Engineering", "title": "Senior Backend Engineer", "email": "priya.sharma@company.com", "manager": "Arjun Rao"},
+  {"id": "E1002", "name": "Arjun Rao", "department": "Engineering", "title": "Engineering Manager", "email": "arjun.rao@company.com", "manager": "Meera Nair"},
+  {"id": "E1003", "name": "Sarah Chen", "department": "Sales", "title": "Account Executive", "email": "sarah.chen@company.com", "manager": "David Kim"},
+  {"id": "E1004", "name": "David Kim", "department": "Sales", "title": "Sales Director", "email": "david.kim@company.com", "manager": "Meera Nair"},
+  {"id": "E1005", "name": "Fatima Khan", "department": "HR", "title": "HR Business Partner", "email": "fatima.khan@company.com", "manager": "Meera Nair"}
+]
